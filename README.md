@@ -1,6 +1,6 @@
 # 💫 About Me:
 - 👋 Hi, I’m Enayat Afridi (Code Hunter)
-- 🌱 7+ years of experience in Android and Web Development
+- 🌱 8+ years of experience in Android and Web Development
 - 👀 Interested in solving a challenging problem.
 - 💞️ Looking forward to collaborating on open source and contributive projects in Android and Web development.
 - ✨ Android (Java/Kotlin) CodeIgniter, Laravel, MEAN Stack, NextJS, Javascript, MongoDB, HTML/CSS, APIs, Front-end / Back-end
